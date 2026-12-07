@@ -1,0 +1,52 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+data/*
+!data/README.md
+
+# Environment variables and credentials
+.env
+.env.*
+*.pem
+*.key
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# LaTeX temporary files
+*.aux
+*.out
+*.bbl
+*.blg
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+
+# Private manuscripts
+manuscript/*
+!manuscript/README.md
+
+# Generated research outputs
+Health_latest_cleaned.csv
+top_10_cvd_freq_itemsets.png

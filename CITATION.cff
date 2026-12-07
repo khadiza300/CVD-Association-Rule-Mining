@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this research or its code, please cite this repository."
+title: "Beyond Single Risk Factors: Apriori-Based Pattern Mining of Cardiovascular Disease in U.S. Adults"
+type: software
+authors:
+  - given-names: Khadiza Tul
+    family-names: Kobra
+    affiliation: Illinois Institute of Technology
+  - given-names: Md Sharuf
+    family-names: Hossain
+    affiliation: Loyola University Chicago
+version: 0.1.0
+abstract: "Exploratory research on cardiovascular risk-factor combinations using Apriori association rule mining and NHANES 2017-2018 data. Manuscript in preparation."
+keywords:
+  - Cardiovascular Disease
+  - Association Rule Mining
+  - Apriori Algorithm
+  - Frequent Pattern Mining
+  - NHANES
+  - Healthcare Data Science
+  - Data Mining
